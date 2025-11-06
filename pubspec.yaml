@@ -1,0 +1,82 @@
+name: squeak_social
+description: A new Flutter project.
+
+publish_to: 'none' # Remove this line if you wish to publish to pub.dev
+
+version: 1.0.0+1
+
+environment:
+  sdk: '>=3.1.0 <4.0.0'
+
+
+dependencies:
+  flutter:
+    sdk: flutter
+
+  flutter_localizations:
+    sdk: flutter
+
+  #Clean
+  equatable:
+  dio:
+  dartz:
+  flutter_bloc:
+  get_it:
+
+
+  #thame
+  lottie:
+  flutter_svg:
+  shared_preferences:
+  google_fonts:
+  iconly:
+  comment_tree:
+  fluttertoast:
+  image_picker:
+  cached_network_image:
+  sqflite:
+  intl_phone_number_input:
+  share_plus:
+  expandable:
+  http_parser:
+  shimmer:
+  animate_do:
+  flutter_local_notifications:
+  carousel_slider:
+
+  #video
+  video_player:
+  chewie:
+
+
+  #voice
+  permission_handler:
+  social_media_recorder:
+  audioplayers:
+
+
+  #Connection
+  signalr_core:
+
+
+
+
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+
+
+  flutter_lints: ^2.0.0
+
+
+flutter:
+
+  uses-material-design: true
+
+  assets:
+    - assets/
+    - assets/json/
+    - assets/images/
+flutter_intl:
+  enabled: true
